@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-HQ, Headquarters is a company surfaced as a portfolio company of 500-global and added to the API Evangelist network as a stub for enrichment. This profile is a lead awaiting the enrichment pipeline.
+HQ, Headquarters is listed as a portfolio company of 500-global in the API Evangelist network. The provided website https://hq.xyz appears to be a generic site offering innovation‑related content in Polish, without clear branding or corporate information linking it to the HQ, Headquarters name. No definitive corporate name, logo, or contact details were found on the site, indicating that the domain may not represent the actual company or that the company’s public web presence is currently unavailable. This profile therefore reflects the limited publicly verifiable information about the entity.
 
-**Areas:** Company
+**Areas:** Company · Portfolio · Venture · Technology · Innovation
 
 ## HQ, Headquarters on APIs.io
 
@@ -90,7 +90,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 2.4** — minimal · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 1.5** — minimal · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
@@ -124,8 +124,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 5.9** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 0.0** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/hq-headquarters/](https://apis.io/providers/hq-headquarters/).
 
